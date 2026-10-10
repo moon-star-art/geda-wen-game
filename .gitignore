@@ -1,0 +1,10 @@
+# 工具与编辑器目录
+.codeartsdoer/
+.arts/
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# 日志
+*.log
